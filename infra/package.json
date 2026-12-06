@@ -19,7 +19,7 @@
     "constructs": "catalog:"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "aws-cdk": "catalog:",
     "tsx": "catalog:",
     "typescript": "^7.0.2",
